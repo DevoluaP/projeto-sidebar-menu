@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sidebar Menu</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo-wrap">
+          <div class="logo-icon">◈</div>
+          <div class="logo-text">Dashboard</div>
+        </div>
+        <button class="toggle-btn" id="toggleBtn">⇄</button>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Main Menu</div>
+        <a class="nav-item active" href="#">
+          <span class="nav-icon">⊞</span>
+          <span class="nav-name">Overview</span>
+          <span class="tooltip">Overview</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">📊</span>
+          <span class="nav-name">Analytics</span>
+          <span class="badge">3</span>
+          <span class="tooltip">Analytics</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">🛍️</span>
+          <span class="nav-name">Products</span>
+          <span class="tooltip">Products</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">👥</span>
+          <span class="nav-name">Customers</span>
+          <span class="tooltip">Customers</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">📦</span>
+          <span class="nav-name">Orders</span>
+          <span class="badge">12</span>
+          <span class="tooltip">Orders</span>
+        </a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">System</div>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">⚙️</span>
+          <span class="nav-name">Settings</span>
+          <span class="tooltip">Settings</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">🔔</span>
+          <span class="nav-name">Notifications</span>
+          <span class="tooltip">Notifications</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">🔒</span>
+          <span class="nav-name">Security</span>
+          <span class="tooltip">Security</span>
+        </a>
+      </div>
+      <div class="sidebar-footer">
+        <div class="user-row">
+          <div class="avatar">JS</div>
+          <div class="user-info">
+            <div class="user-name">João Silva</div>
+            <div class="user-role">Administrator</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="main">
+      <div class="page-title">Good morning, Paulo 👋</div>
+      <div class="page-sub">Here's what's happening today.</div>
+      <div class="cards">
+        <div class="stat-card">
+          <div class="stat-title">Total Revenue</div>
+          <div class="stat-val">R$48.2k</div>
+          <div class="stat-change">↑ 12.5% this month</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-title">New Orders</div>
+          <div class="stat-val">1,284</div>
+          <div class="stat-change">↑ 8.1% this week</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-title">Active Users</div>
+          <div class="stat-val">9,571</div>
+          <div class="stat-change">↑ 3.4% today</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-title">Conversion</div>
+          <div class="stat-val">3.82%</div>
+          <div class="stat-change">↑ 0.5% vs last week</div>
+        </div>
+      </div>
+      <p style="margin-top: 32px; color: #aaa; font-size: 14px">
+        ← Click the toggle button on the sidebar to collapse/expand it.
+      </p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
